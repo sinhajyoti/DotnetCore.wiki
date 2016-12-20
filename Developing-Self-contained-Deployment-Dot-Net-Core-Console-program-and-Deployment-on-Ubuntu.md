@@ -4,7 +4,8 @@ Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE
 ### Step 1: create a sample console app
 run **dotnet new -t console**
 ### Step 2: Edit the Project.json file as following:
-    before edit:
+    before edit:  
+
                 `{  
  "version": "1.0.0-*",  
  "buildOptions":   
