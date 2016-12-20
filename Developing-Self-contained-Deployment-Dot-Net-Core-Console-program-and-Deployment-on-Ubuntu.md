@@ -1,11 +1,29 @@
 # Prerequisites:
-Ensure that you have dotnet core SDK installed. If not then refer [Install CORE SDK](https://www.microsoft.com/net/core#windowscmd)
+Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE SDK](https://www.microsoft.com/net/core#windowscmd)
 # Create the sample console application using Dotnet CLI
 ### Step 1: create a sample console app
 run **dotnet new -t console**
 ### Step 2: Edit the Project.json file as following:
     before edit:
-                `{ "version": "1.0.0-*", "buildOptions": {    "debugType": "portable",    "emitEntryPoint": true   },  "dependencies": {},  "frameworks": {    "netcoreapp1.1": {      "dependencies": {        "Microsoft.NETCore.App": {   **"type": "platform",**          "version": "1.1.0"        }      },      "imports": "dnxcore50"    }  }}
+                `{  
+ "version": "1.0.0-*",  
+ "buildOptions":   
+   {    "debugType": "portable",  
+    "emitEntryPoint": true  
+   },  
+  "dependencies": {},  
+  "frameworks": {  
+    "netcoreapp1.1": {  
+      "dependencies": {  
+        "Microsoft.NETCore.App": {  
+            ** "type": "platform", **  
+            "version": "1.1.0"  
+        }  
+      },  
+      "imports": "dnxcore50"   
+   }  
+  }  
+}  
 `
 After edit:
 `{
