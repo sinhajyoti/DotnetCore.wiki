@@ -25,7 +25,8 @@ run **dotnet new -t console**
   }  
 }  
 
-**After edit:**
+**After edit:**  
+
 {  
   "version": "1.0.0-*",  
   "buildOptions": {  
