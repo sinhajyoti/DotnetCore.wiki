@@ -85,7 +85,7 @@ run **sudo chmod +x CoreConsole2**
 ### Step 4: Run the console app
 simply locate the `Coreconsole2` and drag it over to `$` prompt, you should be all greeted with **"Hello World"**  
 
-run **$ <path to publish folder\>CoreConsole2**  
+run **$ <path to publish folder>CoreConsole2**  
 
 Cheers!!!  
 
