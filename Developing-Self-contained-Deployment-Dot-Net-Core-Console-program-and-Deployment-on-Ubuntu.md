@@ -16,7 +16,8 @@ run **dotnet new -t console**
     "netcoreapp1.1": {  
       "dependencies": {  
         "Microsoft.NETCore.App": {  
-            "type": "platform",
+            "type": "platform",  
+
             "version": "1.1.0"  
         }  
       },  
