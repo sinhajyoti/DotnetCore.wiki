@@ -50,4 +50,5 @@ run **dotnet new -t console**
   }  
 } 
 
-
+Pay attention to the added section of `runtimes' in *after edit* version to support target host OS. Also, in *after edit' version of project.json file, Microsoft.NETCore.App does not contain `Platform` information anymore to make sure dependencies are added as self-contained deploy NOT platform specific deploy.  
+ 
