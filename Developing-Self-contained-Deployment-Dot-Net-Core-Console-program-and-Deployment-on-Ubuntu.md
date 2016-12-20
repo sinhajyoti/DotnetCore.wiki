@@ -82,8 +82,9 @@ You can find a publish folder under this new `<<runtime>>` folder.
 Ensure that you have Ubuntu VM or Server already created for you. Copy the `Publish` folder from your repository on to the Ubuntu server.  
 
 ### Step 3: Grant the required execute permission  
-On Ubuntu, there might be a problem while executing the console app, if it does not have required executable permission on file. On ubuntu machine, locate the CoreConsole2 file(with absolutely no extension) in your `publish` folder
-run `sudo chmod +x CoreConsole2`  
+On Ubuntu, there might be a problem while executing the console app, if it does not have required executable permission on file. On ubuntu machine, locate the CoreConsole2 file(with absolutely no extension) in your `publish` folder  
+
+run `$ sudo chmod +x CoreConsole2`  
 
 ### Step 4: Run the console app
 simply locate the `Coreconsole2` and drag it over to `$` prompt, you should be all greeted with **"Hello World"**  
