@@ -4,9 +4,8 @@ Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE
 ### Step 1: create a sample console app
 run **dotnet new -t console**
 ### Step 2: Edit the Project.json file as following:
-    before edit:  
-
-                `{  
+   **Before edit:**  
+                {  
  "version": "1.0.0-*",  
  "buildOptions":   
    {    "debugType": "portable",  
@@ -25,9 +24,10 @@ run **dotnet new -t console**
    }  
   }  
 }  
-`
-After edit:
-`{
+
+**After edit:**
+
+{
   "version": "1.0.0-*",
   "buildOptions": {
     "debugType": "portable",
@@ -49,4 +49,4 @@ After edit:
   **"ubuntu.16.04-x64":{}**
   }
 }
-`
+
