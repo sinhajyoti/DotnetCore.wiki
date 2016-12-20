@@ -7,7 +7,7 @@ run `dotnet new -t console`
 
 Working sample code base with `publish` information is available at [my repository](https://github.com/sinhajyoti/DotnetCore)  
 
-### Step 2: Edit the Project.json file as following:
+### Step 2: Edit the Project.json file:
    **Before edit:**  
                 `{`  
  `"version": "1.0.0-*",`  
