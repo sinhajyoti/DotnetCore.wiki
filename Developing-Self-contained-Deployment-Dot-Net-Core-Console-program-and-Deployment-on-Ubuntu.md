@@ -16,7 +16,7 @@ run **dotnet new -t console**
     "netcoreapp1.1": {  
       "dependencies": {  
         "Microsoft.NETCore.App": {  
-            **\"type": "platform",**  
+            "type": "platform",
             "version": "1.1.0"  
         }  
       },  
@@ -27,26 +27,27 @@ run **dotnet new -t console**
 
 **After edit:**
 
-{
-  "version": "1.0.0-*",
-  "buildOptions": {
-    "debugType": "portable",
-    "emitEntryPoint": true
-  },
-  "dependencies": {},
-  "frameworks": {
-    "netcoreapp1.1": {
-      "dependencies": {
-        "Microsoft.NETCore.App": {
-          "version": "1.1.0"
-        }
-      },
-      "imports": "dnxcore50"
-    }
-  },
-  **"runtimes":{**
-  **"win7-x64":{},**
-  **"ubuntu.16.04-x64":{}**
-  }
-}
+{  
+  "version": "1.0.0-*",  
+  "buildOptions": {  
+   "debugType": "portable",  
+    "emitEntryPoint": true 
+  },  
+  "dependencies": {},  
+  "frameworks": {  
+    "netcoreapp1.1": {  
+      "dependencies": {  
+        "Microsoft.NETCore.App": {  
+          "version": "1.1.0"  
+        }  
+      },  
+      "imports": "dnxcore50"  
+    }  
+  },  
+  **"runtimes":{**  
+  **"win7-x64":{},**  
+  **"ubuntu.16.04-x64":{}**  
+  }  
+} 
+
 
