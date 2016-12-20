@@ -1,9 +1,12 @@
-# Prerequisites:
+# Pre-requisites:
 Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE SDK](https://www.microsoft.com/net/core#windowscmd)
 # Create the sample console application using Dotnet CLI
 ### Step 1: create a sample console app
 Create a folder called CoreConsole2 and open command prompt (make sure to change in to that directory)  
 run `dotnet new -t console`
+
+Working sample code base with `publish` information is available at [my repository](https://github.com/sinhajyoti/DotnetCore)  
+
 ### Step 2: Edit the Project.json file as following:
    **Before edit:**  
                 `{`  
