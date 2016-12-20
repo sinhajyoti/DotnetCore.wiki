@@ -11,45 +11,45 @@ run **dotnet new -t console**
    `{`  
   `"debugType": "portable",`    
     `"emitEntryPoint": true`  
-   },  
-  "dependencies": {},  
-  "frameworks": {  
-    "netcoreapp1.1": {  
-      "dependencies": {  
-        "Microsoft.NETCore.App": {  
-            "type": "platform",  
-            "version": "1.1.0"  
-        }  
-      },  
-      "imports": "dnxcore50"   
-   }  
-  }  
-}  
+   `},`  
+  `"dependencies": {},`  
+  `"frameworks": {`  
+    `"netcoreapp1.1": {`  
+      `"dependencies": {`  
+        `"Microsoft.NETCore.App": {`  
+            `"type": "platform",`  
+            `"version": "1.1.0"`  
+        `}`  
+      `},`  
+      `"imports": "dnxcore50"`   
+   `}`  
+  `}`  
+`}`  
 
 **After edit:**  
 
-{  
-  "version": "1.0.0-*",  
-  "buildOptions": {  
-   "debugType": "portable",  
-    "emitEntryPoint": true 
-  },  
-  "dependencies": {},  
-  "frameworks": {  
-    "netcoreapp1.1": {  
-      "dependencies": {  
-        "Microsoft.NETCore.App": {  
-          "version": "1.1.0"  
-        }  
-      },  
-      "imports": "dnxcore50"  
-    }  
-  },  
-  "runtimes":{  
-  "win7-x64":{},  
-  "ubuntu.16.04-x64":{}  
-  }  
-} 
+`{`  
+  `"version": "1.0.0-*",`  
+  `"buildOptions": {`  
+   `"debugType": "portable",`  
+    `"emitEntryPoint": true` 
+  `},`  
+  `"dependencies": {},`  
+  `"frameworks": {`  
+    `"netcoreapp1.1": {`  
+      `"dependencies": {`  
+        `"Microsoft.NETCore.App": {`  
+          `"version": "1.1.0"`  
+        `}`  
+      `},`  
+      `"imports": "dnxcore50"`  
+    `}`  
+  `},`  
+  `"runtimes":{`  
+  `"win7-x64":{},`  
+  `"ubuntu.16.04-x64":{}`  
+  `}`  
+`}` 
 
 Pay attention to the added section of `runtimes` in *after edit* version to support target host OS. Also, in *after edit* version of project.json file, Microsoft.NETCore.App does not contain `Platform` information anymore to make sure dependencies are added as self-contained deploy NOT platform specific deploy.  
  
