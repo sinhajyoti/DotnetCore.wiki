@@ -44,7 +44,7 @@ run **dotnet new -t console**
       "imports": "dnxcore50"  
     }  
   },  
-  **"runtimes":{**  
+  ***"runtimes":{**  
   **"win7-x64":{},**  
   **"ubuntu.16.04-x64":{}**  
   }  
