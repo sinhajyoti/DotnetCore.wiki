@@ -59,9 +59,11 @@ run **dotnet restore**
 
 `dotnet restore` should fetch all the dependencies required for 1.)Windows 7 deployment and 2.) Ubuntu 16.04 deployment
 
-### Step 4: Build and run the application
-run **dotnet build**
-run **dotnet run**
+### Step 4: Build and run the application  
+
+run **dotnet build**  
+
+run **dotnet run**  
 
 it shall show "Hello World" on console. That verifies that it works well on Windows OS. Let's publish the code...
 
