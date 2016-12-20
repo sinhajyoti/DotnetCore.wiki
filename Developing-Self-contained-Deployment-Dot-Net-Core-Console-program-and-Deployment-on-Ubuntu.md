@@ -5,8 +5,6 @@ Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE
 run **dotnet new -t console**
 ### Step 2: Edit the Project.json file as following:
    **Before edit:**  
-
-
                 {  
  "version": "1.0.0-*",  
  "buildOptions":   
@@ -27,10 +25,7 @@ run **dotnet new -t console**
   }  
 }  
 
-
-
 **After edit:**
-
 {  
   "version": "1.0.0-*",  
   "buildOptions": {  
