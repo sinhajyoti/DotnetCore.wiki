@@ -68,20 +68,22 @@ run **dotnet run**
 it shall show "Hello World" on console. That verifies that it works well on Windows OS. Let's publish the code...
 
 # Deploy the Core Console App on Ubuntu 16.04
-### Step 1: Publish the build
-run **dotnet publish --configuration Release --runtime ubuntu-16.04-x64**
-the publish command shall create a new folder for each <<runtime>> under bin\release\netcoreapp1.1 folder. For example, after the completion of publish command, you shall see a new folder created for `ubuntu-16.04-x64`.  
-You can find a publish folder under this new <<runtime>> folder.
+### Step 1: Publish the build  
+
+run **dotnet publish --configuration Release --runtime ubuntu-16.04-x64**  
+
+The `dotnet publish` command shall create a new folder for each `<<runtime>>` under `bin\release\netcoreapp1.1` folder. For example, after the completion of publish command, you shall see a new folder created for `ubuntu-16.04-x64`.  
+You can find a publish folder under this new `<<runtime>>` folder.
 
 ### Step 2: Deploy the build on Ubuntu 16.04
- Ensure you have Ubuntu VM or Server created for you. Copy the `Publish` folder from your repository on to the Ubuntu server.  
+Ensure that you have Ubuntu VM or Server already created for you. Copy the `Publish` folder from your repository on to the Ubuntu server.  
 
 ### Step 3: Grant the required execute permission  
-On ubuntu, there might be a problem while executing the console app, if it does not have required executable permission on file. On ubuntu machine, locate the CoreConsole2 file(with absolutely no extension) in your 'publish' folder
+On Ubuntu, there might be a problem while executing the console app, if it does not have required executable permission on file. On ubuntu machine, locate the CoreConsole2 file(with absolutely no extension) in your `publish` folder
 run **sudo chmod +x CoreConsole2**  
 
 ### Step 4: Run the console app
-simply locate the Coreconsole2 and drag it over to $prompt, you should be all greeted with "Hello World"  
+simply locate the `Coreconsole2` and drag it over to `$` prompt, you should be all greeted with **"Hello World"**  
 
 run **$ <path to publish folder\>CoreConsole2**  
 
