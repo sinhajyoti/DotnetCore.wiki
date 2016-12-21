@@ -68,7 +68,7 @@ run `dotnet build`
 
 run `dotnet run`  
 
-it shall show "Hello World" on console. That verifies that it works well on Windows OS. Let's publish the code...
+It shall show "Hello World" as output on console. That verifies that it works well on Windows OS. Let's publish the code...
 
 # Deploy the Core Console App on Ubuntu 16.04
 ### Step 1: Publish the build  
@@ -87,7 +87,7 @@ On Ubuntu, there might be a problem while executing the console app, if it does 
 run `$ sudo chmod +x CoreConsole2`  
 
 ### Step 4: Run the console app
-simply locate the `Coreconsole2` and drag it over to `$` prompt, you should be all greeted with **"Hello World"**  
+Simply locate the `Coreconsole2` and drag it over to `$` prompt, you should be all greeted with **"Hello World"**  
 
 run `$ <path to publish folder>CoreConsole2`  
 
