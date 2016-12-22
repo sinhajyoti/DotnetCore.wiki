@@ -5,7 +5,7 @@ Ensure that you have dotnet core SDK installed. If not, then refer [Install CORE
 Create a folder called CoreConsole2 and open command prompt (make sure to change in to that directory)  
 run `dotnet new -t console`
 
-Working sample code base with `publish` information is available at [my repository](https://github.com/sinhajyoti/DotnetCore)  
+Note:Working sample code base with `publish` information is available at [my repository](https://github.com/sinhajyoti/DotnetCore)  
 
 ### Step 2: Edit the Project.json file:
    **Before edit:**  
